@@ -1,0 +1,38 @@
+{% extends "layout.html" %}
+{% block title %}Əsas Səhifə{% endblock %}
+{% block content %}
+<div class="page active">
+    <section class="container mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight">Maraqlandıranları Soruş, <br class="hidden md:block"> Bildiklərini Paylaş.</h1>
+        <p class="mt-6 max-w-2xl mx-auto text-lg text-gray-400">ITFORM, texnologiya həvəskarları üçün bir görüş nöqtəsidir. Suallar ver, cavablar al və öz məqalələrinlə icmaya töhfə ver.</p>
+    </section>
+    <section class="container mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+         <h2 class="text-xl font-bold mb-4 text-white">Populyar Mövzular</h2>
+         <div class="flex items-center space-x-3 overflow-x-auto pb-4 -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8">
+            <a href="#" class="bg-gray-800 text-gray-200 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap hover:bg-emerald-600 hover:text-white transition-colors">Python</a>
+            <a href="#" class="bg-gray-800 text-gray-200 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap hover:bg-emerald-600 hover:text-white transition-colors">JavaScript</a>
+            <a href="#" class="bg-gray-800 text-gray-200 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap hover:bg-emerald-600 hover:text-white transition-colors">Kibertəhlükəsizlik</a>
+            <a href="#" class="bg-gray-800 text-gray-200 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap hover:bg-emerald-600 hover:text-white transition-colors">Süni İntellekt</a>
+            <a href="#" class="bg-gray-800 text-gray-200 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap hover:bg-emerald-600 hover:text-white transition-colors">DevOps</a>
+            <a href="#" class="bg-gray-800 text-gray-200 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap hover:bg-emerald-600 hover:text-white transition-colors">Mobil Tətbiqlər</a>
+            <a href="#" class="bg-gray-800 text-gray-200 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap hover:bg-emerald-600 hover:text-white transition-colors">Data Elmi</a>
+            <a href="#" class="bg-gray-800 text-gray-200 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap hover:bg-emerald-600 hover:text-white transition-colors">UI/UX Dizayn</a>
+         </div>
+    </section>
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 mt-8">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12">
+            <div class="lg:col-span-2 space-y-8">
+                <!-- Post Item 1 -->
+                <article class="bg-gray-800/50 p-6 rounded-xl shadow-lg hover:bg-gray-800 transition-colors duration-300">
+                     <div class="flex flex-col sm:flex-row"><div class="flex-grow"><div class="flex items-center space-x-3 text-sm mb-3"><img class="w-8 h-8 rounded-full" src="https://placehold.co/40x40/34d399/1f2937?text=R" alt="Author"><span class="text-gray-300 font-medium">Rəsul Ağayev</span><span class="text-gray-500">·</span><span class="text-gray-400">25 Avq, 2025</span></div><h3 class="text-xl font-bold text-white"><a href="{{ url_for('post_detail') }}" class="hover:underline">Flask ilə Müasir Bir API Necə Qurulur?</a></h3><p class="text-gray-400 mt-2">Python-un populyar web framework-ü Flask istifadə edərək, sıfırdan RESTful bir API hazırlamağın addımlarını araşdırırıq...</p></div><a href="{{ url_for('post_detail') }}" class="mt-4 sm:mt-0 sm:ml-6 flex-shrink-0"><img src="https://placehold.co/400x300/059669/f0fdf4?text=Flask" class="rounded-lg object-cover w-full sm:w-48 h-32 sm:h-full"></a></div>
+                </article>
+                <!-- Post Item 2 -->
+                <article class="bg-gray-800/50 p-6 rounded-xl shadow-lg hover:bg-gray-800 transition-colors duration-300">
+                     <div class="flex flex-col sm:flex-row"><div class="flex-grow"><div class="flex items-center space-x-3 text-sm mb-3"><img class="w-8 h-8 rounded-full" src="https://placehold.co/40x40/a78bfa/4c1d95?text=A" alt="Author"><span class="text-gray-300 font-medium">Aysel Yılmaz</span><span class="text-gray-500">·</span><span class="text-gray-400">24 Avq, 2025</span></div><h3 class="text-xl font-bold text-white"><a href="{{ url_for('post_detail') }}" class="hover:underline">React Hooks: useState və useEffect İstifadəsi</a></h3><p class="text-gray-400 mt-2">React-in funksional komponentlərindəki ən təməl iki hook olan useState və useEffect-in istifadə sahələrini nümunələrlə izah edirik.</p></div><a href="{{ url_for('post_detail') }}" class="mt-4 sm:mt-0 sm:ml-6 flex-shrink-0"><img src="https://placehold.co/400x300/8b5cf6/f5f3ff?text=React" class="rounded-lg object-cover w-full sm:w-48 h-32 sm:h-full"></a></div>
+                </article>
+            </div>
+            <aside class="lg:col-span-1"><div class="sticky top-24 bg-gray-800/50 p-6 rounded-xl"><h3 class="text-lg font-bold text-white mb-4">Yeni Başlayanlar Üçün</h3><ul class="space-y-3"><li><a href="#" class="text-gray-300 hover:text-emerald-400 transition-colors">Git və GitHub Əsasları</a></li><li><a href="#" class="text-gray-300 hover:text-emerald-400 transition-colors">İlk React Tətbiqini Yarat</a></li></ul></div></aside>
+        </div>
+    </div>
+</div>
+{% endblock %}

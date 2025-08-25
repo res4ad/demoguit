@@ -1,0 +1,11 @@
+Flask
+Flask-SQLAlchemy
+Flask-Login
+Flask-Dance
+Flask-Mail
+python-dotenv
+itsdangerous
+click
+Pillow
+```bash
+pip install -r requirements.txt

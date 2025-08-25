@@ -1,0 +1,48 @@
+{% extends "layout.html" %}
+{% block title %}Məqalə Detalları{% endblock %}
+{% block content %}
+<div class="page active">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-12 gap-8">
+            <div class="col-span-12 lg:col-span-8">
+                <article class="bg-gray-800/50 rounded-2xl shadow-lg overflow-hidden">
+                    <img src="https://placehold.co/1200x600/059669/f0fdf4?text=API" class="w-full object-cover">
+                    <div class="p-8 sm:p-12">
+                        <header class="mb-8">
+                            <div class="flex items-center space-x-4">
+                                <img class="w-14 h-14 rounded-full" src="https://placehold.co/100x100/34d399/1f2937?text=R" alt="Author">
+                                <div><p class="font-semibold text-lg text-white">Rəsul Ağayev</p><p class="text-sm text-gray-400">Dərc edildi: 25 Avq, 2025</p></div>
+                            </div>
+                            <h1 class="mt-6 text-3xl sm:text-4xl font-extrabold text-emerald-400 leading-tight">Flask ilə Müasir Bir API Necə Qurulur?</h1>
+                        </header>
+                        <div class="prose prose-custom max-w-none">
+                            <p class="text-lg text-gray-400 italic">Python-un populyar web framework-ü Flask istifadə edərək, sıfırdan RESTful bir API hazırlamağın addımlarını araşdırırıq. Bu bələdçi, təməl route-lardan verilənlər bazası inteqrasiyasına qədər hər şeyi əhatə edəcək.</p>
+                            <h2 id="bolum-1">1. Layihənin Qurulması və Virtual Mühit</h2>
+                            <p>Hər Python layihəsində olduğu kimi, işə bir virtual mühit (virtual environment) yaratmaqla başlamaq ən yaxşısıdır. Bu, layihənizin asılılıqlarını sistemin ümumi paketlərindən təcrid etməyə imkan verir.</p>
+                            <pre class="bg-gray-900 text-gray-300 p-4 rounded-lg overflow-x-auto text-sm"><code># Virtual mühit yaratmaq
+python -m venv venv
+
+# Aktivləşdirmək (Windows)
+venv\\Scripts\\activate
+
+# Aktivləşdirmək (macOS/Linux)
+source venv/bin/activate</code></pre>
+                            <h2 id="bolum-2">2. Lazımi Paketlərin Quraşdırılması</h2>
+                            <p>Virtual mühit aktiv olduqda, Flask və digər lazımi kitabxanaları quraşdıra bilərik.</p>
+                            <blockquote>"Yaxşı başlanğıc, işin yarısıdır."</blockquote>
+                            <h3 id="bolum-2-1">Əsas Flask Quraşdırılması</h3>
+                            <p>API-mızın təməlini yaratmaq üçün Flask-i quraşdırmaq kifayətdir.</p>
+                        </div>
+                        <div class="mt-12 pt-6 border-t border-gray-700"><div class="flex flex-wrap gap-2"><a href="#" class="bg-gray-700 text-gray-300 px-3 py-1 rounded-full text-sm font-medium hover:bg-emerald-600">python</a></div></div>
+                    </div>
+                </article>
+                <section class="mt-12 bg-gray-800/50 p-8 rounded-2xl flex items-center space-x-6"><img class="w-20 h-20 rounded-full flex-shrink-0" src="https://placehold.co/100x100/34d399/1f2937?text=R" alt="Author"><div><h3 class="text-xl font-bold text-white">Rəsul Ağayev</h3><p class="text-gray-400 mt-1">Backend Developer və texnologiya yazarı.</p></div></section>
+                <section id="comments" class="mt-12 bg-gray-800/50 p-8 rounded-2xl"><h2 class="text-xl font-bold text-emerald-400 mb-6">Rəylər (1)</h2><div class="space-y-6"><div class="flex items-start space-x-4"><img class="w-10 h-10 rounded-full" src="https://placehold.co/100x100/a78bfa/4c1d95?text=A" alt="Aysel's avatar"><div class="flex-1 bg-gray-800 p-4 rounded-xl rounded-tl-none"><div class="flex items-center justify-between"><p class="font-semibold text-white">Aysel Yılmaz</p><span class="text-xs text-gray-500">2 saat əvvəl</span></div><p class="text-gray-300 mt-2">Əla izah, təşəkkürlər!</p><div class="flex items-center space-x-4 mt-3 text-xs text-gray-500"><button class="hover:text-emerald-400">Bəyən</button><button class="hover:text-emerald-400">Cavabla</button></div></div></div></div></section>
+                <section class="mt-12"><h2 class="text-2xl font-bold text-white mb-6">Oxşar Məqalələr</h2><div class="grid grid-cols-1 sm:grid-cols-2 gap-6"><div class="bg-gray-800/50 p-4 rounded-xl"><h3 class="font-semibold text-white"><a href="#" class="hover:underline">Django ilə REST API Hazırlanması</a></h3><p class="text-sm text-gray-400 mt-1">Əhməd Çəlik</p></div></div></section>
+            </div>
+            <aside class="col-span-12 lg:col-span-4"><div class="sticky top-24"><div class="bg-gray-800/50 p-6 rounded-xl"><h3 class="font-semibold text-white mb-4">Mündəricat</h3><ul id="toc-list" class="space-y-2 text-sm"><li><a href="#bolum-1" class="block text-gray-400 hover:text-emerald-400 transition-colors">1. Layihənin Qurulması</a></li><li><a href="#bolum-2" class="block text-gray-400 hover:text-emerald-400 transition-colors">2. Paketlərin Quraşdırılması</a><ul class="pl-4 mt-2 space-y-2"><li><a href="#bolum-2-1" class="block text-gray-500 hover:text-emerald-400 transition-colors">Əsas Flask Quraşdırılması</a></li></ul></li></ul></div></div></aside>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

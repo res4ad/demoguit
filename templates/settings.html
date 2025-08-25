@@ -1,0 +1,41 @@
+{% extends "layout.html" %}
+{% block title %}Parametrlər{% endblock %}
+{% block content %}
+<div class="page active">
+    <div class="container mx-auto max-w-4xl py-12 px-4">
+        <h1 class="text-3xl font-bold text-white mb-8">Parametrlər</h1>
+        <form method="POST" action="{{ url_for('settings') }}" enctype="multipart/form-data">
+            <div class="bg-gray-800/50 p-8 rounded-2xl space-y-12">
+                <div>
+                    <h2 class="text-xl font-semibold text-white">Profil Məlumatları</h2>
+                    <div class="mt-4 grid grid-cols-1 gap-y-6 sm:grid-cols-2 sm:gap-x-8">
+                        <div>
+                            <label for="full_name" class="block text-sm font-medium text-gray-300">Ad və Soyad</label>
+                            <input type="text" name="full_name" id="full_name" value="{{ current_user.full_name }}" class="form-input mt-1 block w-full">
+                        </div>
+                        <div>
+                            <label for="username" class="block text-sm font-medium text-gray-300">İstifadəçi adı</label>
+                            <input type="text" name="username" id="username" value="{{ current_user.username }}" class="form-input mt-1 block w-full">
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label for="bio" class="block text-sm font-medium text-gray-300">Bio</label>
+                            <textarea name="bio" id="bio" rows="3" class="form-input mt-1 block w-full">{{ current_user.bio or '' }}</textarea>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label for="profile_pic" class="block text-sm font-medium text-gray-300">Profil Şəklini Yenilə</label>
+                            <input id="profile_pic" name="profile_pic" type="file" class="form-input mt-1 block w-full text-gray-300">
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label for="cover_pic" class="block text-sm font-medium text-gray-300">Örtük Şəklini Yenilə (1200x400)</label>
+                            <input id="cover_pic" name="cover_pic" type="file" class="form-input mt-1 block w-full text-gray-300">
+                        </div>
+                    </div>
+                </div>
+                <div class="border-t border-gray-700 pt-8">
+                    <button type="submit" class="bg-emerald-600 text-white px-6 py-2 rounded-md text-sm font-semibold">Dəyişiklikləri Yadda Saxla</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}
